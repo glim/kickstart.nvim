@@ -1,4 +1,4 @@
-local cmp = require'cmp'
+local cmp = require 'cmp'
 
 -- cmp.setup({
 --   mapping = cmp.mapping.preset.insert({
@@ -14,7 +14,7 @@ local function _tab_complete()
   end
 end
 
-vim.keymap.set('i', '<Tab>', _tab_complete,{})
+-- vim.keymap.set('i', '<Tab>', _tab_complete, {})
 
 return {
   "zbirenbaum/copilot.lua",
